@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #6200ea;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    margin: 20px;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #6200ea;
+    color: white;
+    cursor: pointer;
+}
+
+.note {
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* 🌙 Темна тема */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .note {
+    background: #1e1e1e;
+}
+
+.dark input,
+.dark textarea {
+    background: #2a2a2a;
+    color: white;
+    border: none;
+}

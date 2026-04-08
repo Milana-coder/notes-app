@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h1>📝 Notes</h1>
+    <button onclick="toggleTheme()">🌙</button>
+</div>
+
+<div class="container">
+    <input type="text" id="title" placeholder="Заголовок">
+    <textarea id="content" placeholder="Текст нотатки"></textarea>
+    <button onclick="addNote()">Додати</button>
+</div>
+
+<input type="text" id="search" placeholder="Пошук..." oninput="searchNotes()">
+
+<div id="notes"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
